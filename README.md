@@ -1,4 +1,4 @@
-# Bookstore Microservices Application (`ProjekatRZKf`)
+# Bookstore Microservices Application 
 
 A Spring Boot & Spring Cloud microservices application for an online bookstore. It uses Netflix Eureka for service discovery, Spring Cloud Config for centralized configuration, Spring Cloud Gateway with JWT security as the API entry point, OpenFeign for inter-service communication, Resilience4j for rate limiting, and MySQL for per-service persistence.
 
